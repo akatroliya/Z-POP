@@ -1,0 +1,50 @@
+/* Light Mode Defaults */
+:root {
+  /* Brand */
+  --brand: 221 93% 56%;       /* Bright Blue #256CF7 */
+  --brand-ink: 224 100% 13%;  /* Navy #001744 */
+
+  /* Surfaces */
+  --bg: 210 71% 95%;          /* Light Gray #E5F1FA */
+  --surface: 0 0% 100%;       /* White */
+  --surface-2: 210 40% 98%;
+
+  /* Text */
+  --fg: 224 100% 13%;         /* Navy instead of black */
+  --muted: 224 25% 35%;
+
+  /* Borders / focus */
+  --border: 215 35% 88%;
+  --focus: 221 93% 56%;       /* Match brand for consistency */
+
+  /* Accents */
+  --accent-cyan: 191 100% 53%;    /* #12D4FF */
+  --accent-green: 151 100% 71%;   /* #6BFFB3 */
+  --accent-yellow: 54 100% 63%;   /* #FFE641 */
+  --accent-pink: 307 100% 50%;    /* #FE00E2 */
+
+  /* Destructive */
+  --destructive: 353 70% 53%; /* #dc3545 */
+}
+
+/* Dark Mode (navy-tinted enterprise dark) */
+.dark {
+  /* keep brand constant */
+  --bg: 224 100% 8%;
+  --surface: 224 100% 11%;
+  --surface-2: 224 100% 14%;
+
+  --fg: 0 0% 100%;
+  --muted: 214 25% 75%;
+  --border: 224 20% 22%;
+  --focus: 221 93% 56%;
+
+  /* Accents */
+  --accent-cyan: 191 100% 53%;
+  --accent-green: 151 100% 71%;
+  --accent-yellow: 54 100% 63%;
+  --accent-pink: 307 100% 50%;
+
+  /* Destructive */
+  --destructive: 0 72% 61%; /* #ef4444 */
+}
